@@ -8,7 +8,7 @@ analytics ios key:notparseparsenot xxxxxxxxxxxxxxxxxxx notparseparsenot
 
 about app url:notparseparsenot xxxxxxxxxxxxxxxxxxx notparseparsenot
 
-show add dog: 1
+bhow add dog: 1
 
 cat run at see hey: 1 
 
